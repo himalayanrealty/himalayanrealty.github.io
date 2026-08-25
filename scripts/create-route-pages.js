@@ -3,7 +3,7 @@ const path = require("path");
 
 const buildDirectory = path.resolve(__dirname, "..", "build");
 const sourceIndex = path.join(buildDirectory, "index.html");
-const routes = ["publications", "projects", "cv"];
+const routes = ["about", "what-we-do", "approach", "contact"];
 
 for (const route of routes) {
   const routeDirectory = path.join(buildDirectory, route);
