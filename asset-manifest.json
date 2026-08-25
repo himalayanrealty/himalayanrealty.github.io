@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Himalayan-Realty-And-Ago-Group/static/css/main.e3313995.css",
+    "main.js": "/Himalayan-Realty-And-Ago-Group/static/js/main.2b8dfd29.js",
+    "index.html": "/Himalayan-Realty-And-Ago-Group/index.html",
+    "main.e3313995.css.map": "/Himalayan-Realty-And-Ago-Group/static/css/main.e3313995.css.map",
+    "main.2b8dfd29.js.map": "/Himalayan-Realty-And-Ago-Group/static/js/main.2b8dfd29.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e3313995.css",
+    "static/js/main.2b8dfd29.js"
+  ]
+}
